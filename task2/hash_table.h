@@ -1,5 +1,4 @@
-#ifndef HASH_TABLE_HPP
-#define HASH_TABLE_HPP
+#pragma once
 
 #include <string>
 #include <vector>
@@ -35,5 +34,3 @@ public:
     int getCapacity() const;    // Получить ёмкость таблицы
     void printTable() const;    // Вывод всей таблицы
 };
-
-#endif // HASH_TABLE_HPP

@@ -1,5 +1,4 @@
-#ifndef HASH_FUNCTION_HPP
-#define HASH_FUNCTION_HPP
+#pragma once
 
 #include <string>
 #include <vector>
@@ -15,5 +14,3 @@ void unenrolled(const std::string& surname);
 
 // Функция для печати результатов
 void printResults();
-
-#endif 
